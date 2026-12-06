@@ -100,7 +100,7 @@ Code section responsible for controlling the FN-M16P audio module and playing th
 
 ### Diagrams
 
-![Workflow](IMG_20260913_091237)
+![Project image](IMG_20260913_091147.jpg.jpeg)
 
 Workflow showing how the ultrasonic sensor, ESP32, servo motor, and audio module interact during operation.
 
