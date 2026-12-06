@@ -108,7 +108,7 @@ Workflow showing how the ultrasonic sensor, ESP32, servo motor, and audio module
 
 #### Schematic & Circuit
 
-![Circuit](WhatsApp.jpeg.jpeg)
+![Circuit](![Project image](WhatsApp%20Image%202026-12-06%20at%205.44.11%20PM.jpeg))
 
 Circuit diagram showing the connections between the ESP32, HC-SR04 ultrasonic sensor, SG90 servo motor, and FN-M16P audio module.
 
@@ -135,7 +135,7 @@ The completed Betrayal Spoon with the electronics, spoon mechanism, ultrasonic s
 ### Video
 [Watch the project demo video on Google Drive]https://drive.google.com/file/d/17GBaawAaW1u2spEBrAHiIwaYEM83fWHi/view?usp=drivesdk
 
-[Add your demo video link here]
+
 
 The video demonstrates the completed Betrayal Spoon detecting the user's mouth, randomly selecting an outcome, moving the spoon using the servo, and playing the corresponding meme sound.
 
