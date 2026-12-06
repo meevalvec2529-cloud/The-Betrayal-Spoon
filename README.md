@@ -90,11 +90,12 @@ The three outcomes are:
 
 Arduino IDE showing the main control code for the Betrayal Spoon.
 
-![Screenshot2](images/serial-monitor.png)
+![CODE](WhatsApp%20Image%202026-12-06%20at%206.09.26%20PM.jpeg)
+
 
 Serial Monitor showing the ESP32 detecting distance and triggering the spoon mechanism.
 
-![Screenshot3](images/audio-code.png)
+![WORKING OF THE CODE ](WhatsApp%20Image%202026-12-06%20at%206.09.27%20PM.jpeg)
 
 Code section responsible for controlling the FN-M16P audio module and playing the corresponding sound effects.
 
