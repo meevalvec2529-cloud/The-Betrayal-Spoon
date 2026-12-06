@@ -133,6 +133,7 @@ The completed Betrayal Spoon with the electronics, spoon mechanism, ultrasonic s
 ## Project Demo
 
 ### Video
+[Watch the project demo video on Google Drive]https://drive.google.com/file/d/17GBaawAaW1u2spEBrAHiIwaYEM83fWHi/view?usp=drivesdk
 
 [Add your demo video link here]
 
