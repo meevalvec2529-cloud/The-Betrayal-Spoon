@@ -128,9 +128,7 @@ Hardware schematic showing the electrical connections used in the project.
 
 The video demonstrates the completed Betrayal Spoon detecting the user's mouth, randomly selecting an outcome, moving the spoon using the servo, and playing the corresponding meme sound.
 
-### Additional Demos
 
-[Add any additional demo photos, videos, or links here]
 
 ## Team Contributions
 
