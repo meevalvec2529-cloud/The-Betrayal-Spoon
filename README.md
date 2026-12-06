@@ -86,7 +86,7 @@ The three outcomes are:
 
 #### Screenshots
 
-![Screenshot1](IMG_20260913_091237.jpg.jpeg)
+![Project image](IMG_20260913_091147.jpg.jpeg)
 
 Arduino IDE showing the main control code for the Betrayal Spoon.
 
